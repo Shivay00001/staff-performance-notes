@@ -1,5 +1,7 @@
 # Staff Performance Notes
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Per-staff notes with date, a 1–5 rating and free text; summary per staff (note count, average rating, latest note) plus search/filter across staff names and note text.
 
 ## Run
